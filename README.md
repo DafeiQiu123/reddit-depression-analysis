@@ -1,10 +1,4 @@
 # Reddit Depression Symptom Detection
-## Credit
-#### Name: Yuehuan Qiu
-#### CS Login: yqiu35
-#### yuehuan_qiu@brown.edu
-## Video URL
-https://drive.google.com/file/d/1k9tEEtIzTuV62ePpiwRI8PnqQMysEPv0/view?usp=drive_link
 
 ## Setup
 ### Collab Setup
